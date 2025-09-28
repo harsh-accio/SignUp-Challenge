@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SignUp</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="main">
+        <form action="submit" id="data" onchange="allGood()" method="post"></form>
+      <label for="email" name="email">Email</label>
+      <input type="email" name="email" id="email" placeholder="Example@gmail.com"/>
+      <span id="msg1"></span>
+      <label for="password">Password</label>
+      <input type="text" name="password" id="pass" placeholder="Your Password"/>
+       <span id="msg2"></span>
+       <span id="msg3"></span>
+      <button type="submit" id="btn" onclick="submitDetails()">Submit</button>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
